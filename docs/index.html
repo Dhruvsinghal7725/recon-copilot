@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recon Copilot</title>
+  <link rel="icon" href="icons/icon128.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="hero">
+      <img src="icons/icon128.png" alt="Recon Copilot" class="logo" />
+      <h1>Recon Copilot</h1>
+      <p class="tagline">
+        Routes downloaded CSV/XLSX files — and already-saved Google Sheets —
+        into the right Google Sheet, with AI category suggestions and
+        anomaly checks. Runs entirely in your browser.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://github.com/Dhruvsinghal7725/recon-copilot/archive/refs/heads/main.zip">⬇ Download for Chrome</a>
+        <a class="btn-secondary" href="https://github.com/Dhruvsinghal7725/recon-copilot">View source on GitHub</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <p class="eyebrow">How to install it</p>
+      <p class="install-note">
+        Chrome extensions aren't installed from a link the way a web app is —
+        it's a short manual step, not a bug:
+      </p>
+      <ol class="step-list">
+        <li>Click <strong>Download for Chrome</strong> above, then unzip the downloaded file.</li>
+        <li>Open <code>chrome://extensions</code> in Chrome.</li>
+        <li>Turn on <strong>Developer mode</strong> (top-right toggle).</li>
+        <li>Click <strong>Load unpacked</strong> and select the unzipped <code>recon-copilot-main</code> folder (the one containing <code>manifest.json</code>).</li>
+        <li>Done — download a CSV/XLSX, or open an already-saved Google Sheet, to see it in action.</li>
+      </ol>
+      <p class="install-note">
+        <strong>On a managed/corporate Chrome?</strong> Some organizations disable
+        Developer mode via policy, which blocks step 3–4 entirely. If "Load unpacked"
+        is greyed out, that's an IT policy restriction on that machine, not something
+        wrong with the download.
+      </p>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">What it does</p>
+      <ul class="reason-list">
+        <li><strong>Auto-detects downloads.</strong> The moment a CSV/XLSX finishes downloading, a routing window pops up — nothing to click to start it.</li>
+        <li><strong>AI-suggested categories.</strong> Pick up to 5, ranked by confidence, plus your most-used and last-used ones.</li>
+        <li><strong>Anomaly checks.</strong> Flags duplicates, blanks, mismatched totals, or data that doesn't look genuine — per sheet, even across multi-sheet Excel batches.</li>
+        <li><strong>Tag sheets directly.</strong> Open any already-saved Google Sheet and tag it into a category, no download required.</li>
+        <li><strong>Searchable dashboard.</strong> Filter and sort everything you've routed by status, category, folder, or date.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>Built with Claude Code. <a href="https://github.com/Dhruvsinghal7725/recon-copilot">Source on GitHub ↗</a></p>
+    </footer>
+  </div>
+</body>
+</html>
