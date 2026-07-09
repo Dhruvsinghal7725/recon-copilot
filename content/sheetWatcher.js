@@ -1,6 +1,6 @@
 // content/sheetWatcher.js — runs on every Google Sheets page. When the open
 // spreadsheet has a real name (not "Untitled spreadsheet"), offers a small
-// toast asking to tag it into a Recon Copilot category — no download
+// toast asking to tag it into a GSheet Router category — no download
 // required first. Also re-checks whenever the sheet gets renamed, so saving
 // a fresh "Untitled spreadsheet" under a real name triggers it too.
 
@@ -105,7 +105,7 @@ function showToast(spreadsheetId, title) {
       .timer { font-size: 11px; color: rgba(255,255,255,0.75); margin-left: auto; flex-shrink: 0; }
     </style>
     <div class="toast">
-      <p class="msg">✨ Tag <strong>"${title}"</strong> into a Recon Copilot category?</p>
+      <p class="msg">✨ Tag <strong>"${title}"</strong> into a GSheet Router category?</p>
       <div class="row">
         <button class="yes" type="button">Yes</button>
         <button class="no" type="button">No</button>

@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Recon Copilot",
+  "name": "GSheet Router",
   "version": "1.0.0",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAm7erQDFiKGZAo1bIDVP0Re7/N8JdC4bv9Zi84NhwRc0SS4t8avIL0yaeT136gc7N0F5inFEk4u6eqJIU72lYEtHTJU11GGNzx543ZegQpafGd5T6W0r3J3uiHdUKjF2QXTZgVBaLJ1/6bd5y57IWTelX/wgR+e4MrqHPyeh5E1S+z+IFNgbgpx3eqE4QeSzkHMotGaU1NetUE/epPXZha8Fr1pnBy87lxaahfhI3Kx8ZtT6wLyHT0a6i3kE0F9HWnbHlrN9s9Z44WCrl2UO8Ri05Afm1iVvMrzKXmE7sqLekugKx/i8IJr4IqX2YHja8Xn9q6V/4vTeA9GiJaqzIpwIDAQAB",
   "description": "Detects downloaded CSV/XLSX files and routes them into the right Google Sheet, with AI classification and anomaly flags.",
@@ -39,7 +39,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "Recon Copilot",
+    "default_title": "GSheet Router",
     "default_popup": "options.html"
   },
   "options_page": "options.html",

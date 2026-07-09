@@ -343,7 +343,7 @@ function renderLoading(label) {
 function renderSetupRequired() {
   const el = document.createElement("div");
   el.innerHTML = `
-    <p>Set up at least 5 file categories before Recon Copilot can route files.</p>
+    <p>Set up at least 5 file categories before GSheet Router can route files.</p>
     <div class="btn-row">
       <button class="btn-primary" id="openOptionsBtn" style="flex:1">Open setup</button>
     </div>

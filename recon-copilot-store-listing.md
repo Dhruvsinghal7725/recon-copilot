@@ -1,4 +1,4 @@
-# Recon Copilot — Chrome Web Store listing kit
+# GSheet Router — Chrome Web Store listing kit
 
 Copy-paste ready content for the Chrome Web Store Developer Dashboard
 (chrome.google.com/webstore/devconsole). Fields are labeled to match what
@@ -10,7 +10,7 @@ you'll see in the dashboard.
 
 ### Extension name
 ```
-Recon Copilot
+GSheet Router
 ```
 
 ### Summary (max 132 characters)
@@ -32,19 +32,19 @@ English (United States)
 ### Detailed description
 
 ```
-Recon Copilot cuts out the manual copy-paste between your downloads folder
+GSheet Router cuts out the manual copy-paste between your downloads folder
 and Google Sheets — and adds a layer of AI-assisted review most upload
 tools skip entirely.
 
 HOW IT WORKS
-When you download a CSV or XLSX file, Recon Copilot detects it
+When you download a CSV or XLSX file, GSheet Router detects it
 automatically and opens a small window asking where it should go:
 
 - Search your existing Google Sheets and pick one
 - Create a brand new sheet on the spot
 - Skip it if you don't need to route this file
 
-Before anything is written, Recon Copilot sends a sample of the file to
+Before anything is written, GSheet Router sends a sample of the file to
 Claude (Anthropic's AI) to:
 
 - Identify what kind of file it is (PnL extract, vendor reconciliation,
@@ -77,7 +77,7 @@ WHAT IT DOES NOT DO
 PERMISSIONS, IN PLAIN LANGUAGE
 - Downloads: to notice when a new CSV/XLSX file finishes downloading
 - Identity: to sign you into your own Google account for Drive/Sheets
-  access (standard Google OAuth — Recon Copilot never sees your password)
+  access (standard Google OAuth — GSheet Router never sees your password)
 - Storage: to remember your upload history for the dashboard, on your
   device only
 - Notifications: to alert you when a file is ready to route
@@ -92,7 +92,7 @@ individually. Use these:
 
 ### Single purpose description
 ```
-Recon Copilot detects downloaded spreadsheet files (CSV/XLSX) and helps
+GSheet Router detects downloaded spreadsheet files (CSV/XLSX) and helps
 the user route their contents into a Google Sheet of their choosing,
 with an AI-generated summary and data-quality check before the data is
 written.
@@ -180,12 +180,12 @@ Drive/Sheets scopes. Save this as `privacy-policy.md`, publish it (e.g.
 GitHub Pages, Notion public page), and paste that URL into the dashboard.
 
 ```markdown
-# Recon Copilot — Privacy Policy
+# GSheet Router — Privacy Policy
 
 Last updated: [DATE]
 
 ## What this extension does
-Recon Copilot detects CSV/XLSX files you download and, at your request,
+GSheet Router detects CSV/XLSX files you download and, at your request,
 routes their contents into a Google Sheet you select or create. Before
 writing to the sheet, it sends a sample of the file to Anthropic's Claude
 API to classify the file type and flag likely data issues.
@@ -240,5 +240,5 @@ Capture these for the strongest listing:
    triggering right after a download
 
 ## Promo tile (optional, 440x280)
-Simple version: extension icon + "Recon Copilot" + one line: "AI-checked
+Simple version: extension icon + "GSheet Router" + one line: "AI-checked
 uploads to Google Sheets."

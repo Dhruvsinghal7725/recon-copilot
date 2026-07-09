@@ -265,7 +265,7 @@ async function renderDriveStatus() {
     }
   } catch (e) {
     // Never let a Drive-status failure block the rest of the dashboard from rendering.
-    console.error("Recon Copilot: could not check Drive connection", e);
+    console.error("GSheet Router: could not check Drive connection", e);
     statusEl.textContent = "Could not check connection status.";
     connectBtn.style.display = "";
     disconnectBtn.style.display = "none";
@@ -288,7 +288,7 @@ connectDriveBtn.addEventListener("click", DomUtils.guardClick(connectDriveBtn, a
     await GoogleApi.getAuthToken({ interactive: true });
     await renderDriveStatus();
   } catch (e) {
-    console.error("Recon Copilot: Drive connect failed", e);
+    console.error("GSheet Router: Drive connect failed", e);
     statusEl.textContent = "Could not connect: " + e.message;
   }
 }));

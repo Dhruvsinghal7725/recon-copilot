@@ -1,4 +1,4 @@
-# Recon Copilot
+# GSheet Router
 
 An extension that catches CSV/XLSX downloads (and already-saved Google
 Sheets you open) and helps route them into the right Google Sheet — AI
@@ -58,7 +58,7 @@ instead.
 3. **APIs & Services → OAuth consent screen**:
    - User type: External (Internal if you're on Google Workspace and only
      need it for yourself/your org)
-   - Fill in app name ("Recon Copilot"), your email, done
+   - Fill in app name ("GSheet Router"), your email, done
    - Scopes: add `drive.file` and `spreadsheets` (the same two used in
      `manifest.json`)
    - Under **Test users**, add your own Google account email. This keeps
@@ -118,14 +118,14 @@ tools with session-based download links), the popup will show a
 drag-and-drop zone instead — just drag the file you downloaded into it.
 
 **Check the dashboard:** right-click the extension icon → **Options**, or
-go to `chrome://extensions`, click "Details" on Recon Copilot, then
+go to `chrome://extensions`, click "Details" on GSheet Router, then
 "Extension options."
 
 ---
 
 ## 4. Debugging tips
 
-- **Service worker logs**: `chrome://extensions` → Recon Copilot →
+- **Service worker logs**: `chrome://extensions` → GSheet Router →
   "service worker" link → opens DevTools for `background.js`
 - **Popup logs**: right-click inside the open popup → Inspect
 - **"Error 400: redirect_uri_mismatch" or similar OAuth errors**: almost

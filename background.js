@@ -90,7 +90,7 @@ function notifyUser(filename) {
     {
       type: "basic",
       iconUrl: "icons/icon128.png",
-      title: "Recon Copilot",
+      title: "GSheet Router",
       message: `Detected "${filename}" — choose where it goes.`,
       priority: 1
     },
