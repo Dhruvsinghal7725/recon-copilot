@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recon Copilot — How it works</title>
+  <link rel="stylesheet" href="tutorial.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <span class="dot"></span>
+      <h1>Recon Copilot</h1>
+      <span class="subtitle">How it works</span>
+    </header>
+
+    <section class="card">
+      <p class="eyebrow">What is this?</p>
+      <p>
+        Recon Copilot watches for CSV/XLSX files you download and helps you route each one into the
+        right Google Sheet — automatically suggesting which category it belongs to and flagging anything
+        that looks off (duplicates, blanks, mismatched totals, or data that doesn't look genuine). It also
+        works the other way around: open any Google Sheet you've already saved, and it can offer to tag
+        that sheet into a category too, no download required.
+      </p>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">Why use it?</p>
+      <ul class="reason-list">
+        <li><strong>Saves time.</strong> No more manually opening a file, figuring out which tracker it belongs in, and copy-pasting rows.</li>
+        <li><strong>Keeps things consistent.</strong> Every file lands in the same categories, in the same sheets, every time — even multi-sheet Excel workbooks, all in one pass.</li>
+        <li><strong>Catches mistakes early.</strong> AI checks every sheet for anomalies before it gets buried in a spreadsheet.</li>
+        <li><strong>One place to look back.</strong> The dashboard shows everything you've routed, flagged, or skipped — searchable, filterable, and sortable.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">How to use it</p>
+      <ol class="step-list">
+        <li>
+          <strong>Connect Google Drive — once.</strong>
+          Open the dashboard and click <em>Connect Google Drive</em>. Recon Copilot reuses that
+          connection everywhere until you disconnect.
+        </li>
+        <li>
+          <strong>Set up your categories.</strong>
+          Add at least 5 file categories, each with a short description of what belongs there
+          (e.g. "PNL — monthly profit & loss exports with revenue/expense line items").
+        </li>
+        <li>
+          <strong>Download a file like normal.</strong>
+          The moment a CSV or XLSX finishes downloading, Recon Copilot pops up automatically —
+          nothing to click to start it. Multi-sheet Excel files let you pick which sheets to route,
+          preview each one, and include/exclude sheets right up until you confirm.
+        </li>
+        <li>
+          <strong>Pick up to 5 categories.</strong>
+          Recon Copilot suggests categories ranked by confidence, plus your most-used and
+          last-used ones — or add a brand-new category on the spot if nothing fits. You can
+          toggle a category off (and back on) any time before you confirm.
+        </li>
+        <li>
+          <strong>Pick where it goes.</strong>
+          Choose an existing Google Sheet or create a new one, in any Drive folder — including a
+          brand-new nested folder path, typed in one go (e.g. <code>Finance/PNL/2026</code>).
+        </li>
+        <li>
+          <strong>Confirm and you're done.</strong>
+          Recon Copilot writes the rows in, tags the entry in your history, and flags anything
+          it thinks needs a second look.
+        </li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">Already have a sheet open?</p>
+      <p>
+        Open any Google Sheet that has a real name (not "Untitled spreadsheet"), and Recon Copilot
+        may show a small toast in the corner asking if you'd like to tag it into a category — same
+        AI-suggested category picker as above, just without a destination to pick since the sheet's
+        already open. It also triggers the moment you rename a fresh sheet away from "Untitled
+        spreadsheet". It'll ask up to 3 times per sheet, then leave it alone.
+      </p>
+    </section>
+
+    <section class="card">
+      <p class="eyebrow">Good to know</p>
+      <ul class="reason-list">
+        <li>Click <strong>Open in tab ↗</strong> in the popup any time for a bigger, easier-to-use view of the dashboard.</li>
+        <li>Every category card on the dashboard opens its full file history in a scrollable window — click it any time to browse, open, or copy a link to a past file.</li>
+        <li>Search, filter, and sort your history: by status (clean/flagged/skipped), by category — matching <em>any</em> selected category or an <em>exact</em> combination — by folder, or by date range.</li>
+        <li>You can always come back to this guide from the <strong>❔ How it works</strong> button on the dashboard.</li>
+      </ul>
+    </section>
+
+    <div class="cta-row">
+      <button class="btn-primary" id="dashboardBtn" type="button">Take me to the dashboard →</button>
+    </div>
+  </div>
+  <script src="tutorial.js"></script>
+</body>
+</html>

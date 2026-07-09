@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recon Copilot — Dashboard</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <span class="dot"></span>
+      <h1>Recon Copilot</h1>
+      <span class="subtitle">Recent uploads</span>
+      <button class="btn-ghost" id="guideBtn" type="button" style="margin-left:auto;">❔ How it works</button>
+      <button class="btn-ghost" id="openFullBtn" type="button" style="display:none;">Open in tab ↗</button>
+    </header>
+    <section class="setup-section">
+      <p class="section-label">Google Drive connection</p>
+      <p id="driveStatus" class="setup-hint">Checking connection...</p>
+      <p class="setup-hint">Connect once — after that, Recon Copilot reuses your signed-in Google account automatically everywhere in the extension, until you disconnect.</p>
+      <div class="setup-actions">
+        <button class="btn-primary" id="connectDriveBtn" type="button">Connect Google Drive</button>
+        <button class="btn-ghost" id="disconnectDriveBtn" type="button" style="display:none">Disconnect</button>
+      </div>
+    </section>
+    <section class="setup-section">
+      <p class="section-label">Your file categories</p>
+      <p class="setup-hint">Recon Copilot sorts every routed file into one of these. At least 5 are required (each with a name and a short description of what belongs there) before it will start routing — add more any time.</p>
+      <p id="bucketSummary" class="bucket-summary"></p>
+      <div class="bucket-inputs" id="bucketInputs"></div>
+      <div class="setup-actions" id="categoryActions"></div>
+    </section>
+    <div id="stats" class="stats"></div>
+    <div id="historyFilterBar"></div>
+    <div id="list" class="list"></div>
+    <div class="footer-row">
+      <button class="btn-ghost danger" id="clearBtn">Clear history</button>
+    </div>
+  </div>
+  <script src="lib/history.js"></script>
+  <script src="lib/buckets.js"></script>
+  <script src="lib/googleApi.js"></script>
+  <script src="lib/aiClassify.js"></script>
+  <script src="lib/domUtils.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
