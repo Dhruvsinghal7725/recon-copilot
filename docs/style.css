@@ -56,8 +56,10 @@ body {
 .topbar-brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--teal-dark); }
 .topbar-logo { width: 26px; height: 26px; border-radius: 7px; }
 
+.topbar-links { display: flex; align-items: center; gap: 22px; }
 .topbar-link { color: var(--muted); font-size: 13.5px; font-weight: 600; text-decoration: none; transition: color 0.15s; }
 .topbar-link:hover { color: var(--teal-dark); }
+.topbar-link.active { color: var(--teal-dark); }
 
 /* ---------- hero ---------- */
 

@@ -1,0 +1,218 @@
+/* ---------- demo page hero ---------- */
+
+.demo-hero { max-width: 1040px; margin: 0 auto; padding: 44px 24px 8px; text-align: center; }
+.demo-hero h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.02em; margin: 14px 0 12px; }
+.demo-hero .tagline { max-width: 560px; margin: 0 auto; color: var(--muted); font-size: 15.5px; }
+
+.demo-main { max-width: 780px; margin: 0 auto; padding: 24px 24px 8px; }
+
+/* ---------- use case sections ---------- */
+
+.usecase { padding: 44px 0; }
+.usecase:not(:last-child) { border-bottom: 1px solid var(--line); }
+
+.usecase-head { text-align: center; margin-bottom: 26px; }
+
+.usecase-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--teal-dark);
+  background: var(--teal-tint);
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin-bottom: 12px;
+}
+
+.usecase-head h2 { font-size: 24px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.01em; }
+.usecase-head p { max-width: 480px; margin: 0 auto; color: var(--muted); font-size: 14.5px; }
+
+/* ---------- slideshow ---------- */
+
+.slideshow { max-width: 420px; margin: 0 auto; }
+
+.slide-viewport { position: relative; min-height: 330px; display: flex; flex-direction: column; justify-content: center; }
+
+.slide {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  animation: slide-in 0.25s ease-out;
+}
+.slide.is-active { display: flex; }
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-caption {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.55;
+  padding: 0 8px;
+}
+.slide-caption strong { color: var(--ink); }
+
+.slide-controls { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 16px; }
+
+.slide-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+.slide-btn:hover { border-color: var(--teal); color: var(--teal-dark); transform: translateY(-1px); }
+.slide-btn:active { transform: translateY(0); }
+
+.slide-dots { display: flex; gap: 7px; }
+.slide-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+.slide-dot.is-active { background: var(--teal); transform: scale(1.3); }
+
+/* ---------- browser frame mockup (download/tab bar) ---------- */
+
+.browser-frame {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.browser-bar { padding: 10px 14px; background: var(--page); border-bottom: 1px solid var(--line); }
+.url-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.browser-tabs { display: flex; padding: 8px 8px 0; background: var(--page); gap: 4px; }
+.browser-tab {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px 8px 0 0;
+  background: var(--surface);
+  color: var(--muted);
+}
+.browser-tab.active { color: var(--ink); border: 1px solid var(--line); border-bottom: none; }
+
+.download-toast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  font-size: 13px;
+}
+.download-icon { color: var(--teal); font-size: 16px; }
+.download-name { flex: 1; font-weight: 600; }
+.download-check { color: var(--teal-dark); font-weight: 700; font-size: 12px; }
+
+/* ---------- toast mockup (matches the real on-page toast) ---------- */
+
+.browser-frame-toast { position: relative; padding-bottom: 90px; }
+
+.toast-mockup {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 240px;
+  background: #0f766e;
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.toast-msg { margin: 0; font-size: 11.5px; line-height: 1.45; }
+.toast-msg strong { font-weight: 700; }
+.toast-row { display: flex; align-items: center; gap: 6px; }
+.toast-btn { font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 6px; }
+.toast-btn.yes { background: #fff; color: #0f766e; flex: 1; text-align: center; }
+.toast-btn.no { background: rgba(255,255,255,0.18); }
+.toast-timer { font-size: 10px; color: rgba(255,255,255,0.75); margin-left: auto; }
+
+/* ---------- extra mockup pieces reused from the hero mockup's language ---------- */
+
+.mockup-chip-row { display: flex; gap: 6px; }
+.mockup-folder-chip {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--teal-tint);
+  color: var(--teal-dark);
+}
+
+.mockup-sheet-list { display: flex; flex-direction: column; gap: 6px; }
+.mockup-sheet-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--page);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+.mockup-sheet-meta { font-size: 10.5px; font-weight: 500; color: var(--muted-soft); }
+
+.mockup-dash-row { display: flex; align-items: center; justify-content: space-between; }
+.mockup-dash-name { font-weight: 700; font-size: 13px; }
+.mockup-dash-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  background: var(--teal-tint);
+  color: var(--teal-dark);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.mockup-dash-meta { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.mockup-dash-arrow { font-size: 11.5px; color: var(--muted); }
+
+/* ---------- video slot ---------- */
+
+.video-slot { max-width: 640px; margin: 28px auto 0; }
+
+.video-placeholder {
+  border: 1.5px dashed var(--line);
+  border-radius: 12px;
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+.video-icon { font-size: 26px; display: block; margin-bottom: 10px; }
+.video-placeholder p { margin: 0 0 6px; font-size: 13.5px; }
+.video-hint { font-size: 12px; color: var(--muted-soft); max-width: 440px; margin: 0 auto; }
+
+.video-slot video { width: 100%; border-radius: 12px; box-shadow: var(--shadow-sm); display: block; }
+
+@media (max-width: 480px) {
+  .demo-hero h1 { font-size: 26px; }
+  .toast-mockup { width: 200px; }
+}

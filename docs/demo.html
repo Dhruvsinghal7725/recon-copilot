@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GSheet Router — Demo</title>
+  <link rel="icon" href="icons/icon128.png" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-brand">
+      <img src="icons/icon128.png" alt="" class="topbar-logo" />
+      <span>GSheet Router</span>
+    </div>
+    <div class="topbar-links">
+      <a class="topbar-link active" href="demo.html">Demo</a>
+      <a class="topbar-link" href="https://github.com/Dhruvsinghal7725/recon-copilot">GitHub ↗</a>
+    </div>
+  </nav>
+
+  <header class="demo-hero">
+    <span class="badge">👀 See it in action</span>
+    <h1>Two ways in, one flow.</h1>
+    <p class="tagline">
+      GSheet Router starts itself two ways — a file finishing its download,
+      or opening a Google Sheet you've already saved. Step through both below.
+    </p>
+  </header>
+
+  <main class="demo-main">
+    <!-- ===================== USE CASE A: DOWNLOAD ===================== -->
+    <section class="usecase">
+      <div class="usecase-head">
+        <span class="usecase-tag">Use case 1</span>
+        <h2>Downloading a file</h2>
+        <p>The moment a CSV or XLSX finishes downloading, the routing window opens on its own — nothing to click.</p>
+      </div>
+
+      <div class="slideshow" data-slideshow>
+        <div class="slide-viewport">
+
+          <div class="slide is-active">
+            <div class="browser-frame">
+              <div class="browser-bar"><span class="url-pill">reports.internal.company.com</span></div>
+              <div class="download-toast">
+                <span class="download-icon">⬇</span>
+                <span class="download-name">pnl-sample.csv</span>
+                <span class="download-check">✓ Done</span>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>1. File finishes downloading.</strong> GSheet Router is watching in the background — no setup per file, no button to press.</p>
+          </div>
+
+          <div class="slide">
+            <div class="mockup">
+              <div class="mockup-titlebar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+              <div class="mockup-body">
+                <div class="mockup-file-chip">
+                  <span class="mockup-file-name">pnl-sample.csv</span>
+                  <span class="mockup-file-ext">CSV</span>
+                </div>
+                <div class="mockup-summary">✨ This file contains monthly profit and loss data with revenue, cost, and net profit.</div>
+                <p class="mockup-label">Pick up to 5 categories</p>
+                <div class="mockup-chips">
+                  <span class="mockup-chip selected">✓ PNL</span>
+                  <span class="mockup-chip">Revenue</span>
+                  <span class="mockup-chip">Cost</span>
+                  <span class="mockup-chip">Others</span>
+                </div>
+                <div class="mockup-btn">Continue (1/5 selected)</div>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>2. The routing window pops open automatically.</strong> AI already read the file and suggested a category before the user's even looked at it.</p>
+          </div>
+
+          <div class="slide">
+            <div class="mockup">
+              <div class="mockup-titlebar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+              <div class="mockup-body">
+                <p class="mockup-label">Save in</p>
+                <div class="mockup-chip-row">
+                  <span class="mockup-folder-chip">📁 My Drive</span>
+                </div>
+                <p class="mockup-label" style="margin-top:10px">Quick picks</p>
+                <div class="mockup-sheet-list">
+                  <div class="mockup-sheet-item"><span>📄 PNL Tracker</span><span class="mockup-sheet-meta">Recent</span></div>
+                  <div class="mockup-sheet-item"><span>📄 Cost Tracker</span><span class="mockup-sheet-meta">Recent</span></div>
+                </div>
+                <div class="mockup-btn">✨ Create new sheet</div>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>3. Pick a destination.</strong> An existing sheet, or a new one — in any Drive folder, nested paths included.</p>
+          </div>
+
+          <div class="slide">
+            <div class="mockup">
+              <div class="mockup-titlebar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+              <div class="mockup-body">
+                <div class="mockup-dash-row">
+                  <span class="mockup-dash-name">pnl-sample.csv</span>
+                  <span class="mockup-dash-badge">Clean</span>
+                </div>
+                <div class="mockup-dash-meta">
+                  <span class="mockup-chip selected" style="cursor:default">✓ PNL</span>
+                  <span class="mockup-dash-arrow">→ PNL Tracker</span>
+                </div>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>4. Written &amp; logged.</strong> Rows land in the sheet; the entry, its category, and any anomalies are on the dashboard.</p>
+          </div>
+
+        </div>
+
+        <div class="slide-controls">
+          <button type="button" class="slide-btn" data-prev aria-label="Previous step">←</button>
+          <div class="slide-dots" data-dots></div>
+          <button type="button" class="slide-btn" data-next aria-label="Next step">→</button>
+        </div>
+      </div>
+
+      <div class="video-slot">
+        <div class="video-placeholder">
+          <span class="video-icon">🎬</span>
+          <p>Screen recording not added yet.</p>
+          <p class="video-hint">Drop a file at <code>docs/videos/download-flow.mp4</code> and swap in the commented-out <code>&lt;video&gt;</code> tag in <code>demo.html</code> to replace this placeholder.</p>
+        </div>
+        <!--
+        <video controls poster="videos/download-flow-poster.png">
+          <source src="videos/download-flow.mp4" type="video/mp4" />
+        </video>
+        -->
+      </div>
+    </section>
+
+    <!-- ===================== USE CASE B: OPEN SHEET ===================== -->
+    <section class="usecase">
+      <div class="usecase-head">
+        <span class="usecase-tag">Use case 2</span>
+        <h2>Opening a Google Sheet</h2>
+        <p>No download needed — open any Google Sheet that already has a real name, and it offers to tag itself.</p>
+      </div>
+
+      <div class="slideshow" data-slideshow>
+        <div class="slide-viewport">
+
+          <div class="slide is-active">
+            <div class="browser-frame">
+              <div class="browser-tabs">
+                <div class="browser-tab active">📊 Q3 Marketing Spend</div>
+              </div>
+              <div class="browser-bar"><span class="url-pill">docs.google.com/spreadsheets/d/…</span></div>
+            </div>
+            <p class="slide-caption"><strong>1. You open an already-saved Google Sheet.</strong> Any sheet with a real name — not a fresh "Untitled spreadsheet."</p>
+          </div>
+
+          <div class="slide">
+            <div class="browser-frame browser-frame-toast">
+              <div class="browser-tabs">
+                <div class="browser-tab active">📊 Q3 Marketing Spend</div>
+              </div>
+              <div class="toast-mockup">
+                <p class="toast-msg">✨ Tag <strong>"Q3 Marketing Spend"</strong> into a GSheet Router category?</p>
+                <div class="toast-row">
+                  <span class="toast-btn yes">Yes</span>
+                  <span class="toast-btn no">No</span>
+                  <span class="toast-timer">10s</span>
+                </div>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>2. A toast offers to tag it.</strong> Answered or ignored, it only asks up to 3 times per sheet, then stops.</p>
+          </div>
+
+          <div class="slide">
+            <div class="mockup">
+              <div class="mockup-titlebar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+              <div class="mockup-body">
+                <div class="mockup-file-chip">
+                  <span class="mockup-file-name">Q3 Marketing Spend</span>
+                  <span class="mockup-file-ext">SHEET</span>
+                </div>
+                <div class="mockup-summary">✨ This sheet tracks Q3 marketing spend by channel, with budget vs. actual columns.</div>
+                <p class="mockup-label">Pick up to 5 categories</p>
+                <div class="mockup-chips">
+                  <span class="mockup-chip selected">✓ Marketing</span>
+                  <span class="mockup-chip">Budget</span>
+                  <span class="mockup-chip">Others</span>
+                </div>
+                <div class="mockup-btn">Tag this sheet</div>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>3. The same category picker appears.</strong> No destination step this time — the sheet is already open, so that's already decided.</p>
+          </div>
+
+          <div class="slide">
+            <div class="mockup">
+              <div class="mockup-titlebar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+              <div class="mockup-body">
+                <div class="mockup-dash-row">
+                  <span class="mockup-dash-name">Q3 Marketing Spend</span>
+                  <span class="mockup-dash-badge">Clean</span>
+                </div>
+                <div class="mockup-dash-meta">
+                  <span class="mockup-chip selected" style="cursor:default">✓ Marketing</span>
+                  <span class="mockup-dash-arrow">no file written — tag only</span>
+                </div>
+              </div>
+            </div>
+            <p class="slide-caption"><strong>4. Tagged — nothing written to the sheet itself.</strong> Just a category, logged to the same dashboard as downloaded files.</p>
+          </div>
+
+        </div>
+
+        <div class="slide-controls">
+          <button type="button" class="slide-btn" data-prev aria-label="Previous step">←</button>
+          <div class="slide-dots" data-dots></div>
+          <button type="button" class="slide-btn" data-next aria-label="Next step">→</button>
+        </div>
+      </div>
+
+      <div class="video-slot">
+        <div class="video-placeholder">
+          <span class="video-icon">🎬</span>
+          <p>Screen recording not added yet.</p>
+          <p class="video-hint">Drop a file at <code>docs/videos/tag-sheet-flow.mp4</code> and swap in the commented-out <code>&lt;video&gt;</code> tag in <code>demo.html</code> to replace this placeholder.</p>
+        </div>
+        <!--
+        <video controls poster="videos/tag-sheet-flow-poster.png">
+          <source src="videos/tag-sheet-flow.mp4" type="video/mp4" />
+        </video>
+        -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with Claude Code · <a href="https://github.com/Dhruvsinghal7725/recon-copilot">Source on GitHub ↗</a></p>
+  </footer>
+
+  <script src="demo.js"></script>
+</body>
+</html>
